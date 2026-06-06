@@ -1,6 +1,7 @@
 from supabase import create_client
+import os
 
 supabase = create_client(
     "https://cvofdkstedoaqhxspnsn.supabase.co",
-    "sb_secret_tOLt9HThRoy353OkPVTWdQ_O6KRACiX"
+    os.environ.get("SUPABASE_KEY")
 )
