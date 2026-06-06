@@ -31,7 +31,7 @@ python-dateutil==2.9.0.post0
 pyzmq==27.1.0
 requests==2.33.1
 requests-toolbelt==1.0.0
-supabase==2.3.4
+supabase==1.0.3
 six==1.17.0
 sqlparse==0.5.5
 starlette==1.0.1
